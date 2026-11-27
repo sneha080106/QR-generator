@@ -1,0 +1,23 @@
+{
+  "name": "qr-generator",
+  "version": "1.0.0",
+  "description": "This project generates QR-codes from URLs.",
+  "homepage": "https://github.com/sneha080106/QR-generator#readme",
+  "bugs": {
+    "url": "https://github.com/sneha080106/QR-generator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sneha080106/QR-generator.git"
+  },
+  "license": "ISC",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "inquirer": "^14.3.1",
+    "qr-image": "^3.2.0"
+  }
+}
